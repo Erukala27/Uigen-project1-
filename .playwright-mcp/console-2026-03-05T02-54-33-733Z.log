@@ -1,0 +1,96 @@
+[      53ms] [ERROR] ./src/lib/prompts/generation.tsx:31:68
+Parsing ecmascript source code failed
+  29 | **DO pursue originality:**
+  30 | * **Color**: Pick a palette with intention — dark charcoal + warm amber, off-white + forest green, deep navy + coral, stone + rust. Avoid the default Tailwind rainbow (blue-500, green-500, red-500)
+> 31 | * **Typography**: Use dramatic scale contrast — a massive `text-7xl font-black` headline next to `text-xs tracking-widest uppercase` labels. Mix weights aggressively
+     |                                                                    ^
+  32 | * **Layout**: Make the App wrapper part of the design — full-bleed color, diagonal splits, overlapping elements, edge-to-edge sections. Not everything needs to float in a gray void
+  33 | * **Depth**: Earn depth through contrast and layering, not `shadow-md`. Try `shadow-[8px_8px_0px_#000]` for brutalist, or `backdrop-blur-xl bg-white/10` for glass
+  34 | * **Buttons & inputs**: Style them to match the aesthetic — a brutalist button has a hard black border and no border-radius; a luxury button is wide, spaced-out caps, and subtle gold
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     198ms] [ERROR] ./src/lib/prompts/generation.tsx:31:68
+Parsing ecmascript source code failed
+  29 | **DO pursue originality:**
+  30 | * **Color**: Pick a palette with intention — dark charcoal + warm amber, off-white + forest green, deep navy + coral, stone + rust. Avoid the default Tailwind rainbow (blue-500, green-500, red-500)
+> 31 | * **Typography**: Use dramatic scale contrast — a massive `text-7xl font-black` headline next to `text-xs tracking-widest uppercase` labels. Mix weights aggressively
+     |                                                                    ^
+  32 | * **Layout**: Make the App wrapper part of the design — full-bleed color, diagonal splits, overlapping elements, edge-to-edge sections. Not everything needs to float in a gray void
+  33 | * **Depth**: Earn depth through contrast and layering, not `shadow-md`. Try `shadow-[8px_8px_0px_#000]` for brutalist, or `backdrop-blur-xl bg-white/10` for glass
+  34 | * **Buttons & inputs**: Style them to match the aesthetic — a brutalist button has a hard black border and no border-radius; a luxury button is wide, spaced-out caps, and subtle gold
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     199ms] [ERROR] ./src/lib/prompts/generation.tsx:31:68
+Parsing ecmascript source code failed
+  29 | **DO pursue originality:**
+  30 | * **Color**: Pick a palette with intention — dark charcoal + warm amber, off-white + forest green, deep navy + coral, stone + rust. Avoid the default Tailwind rainbow (blue-500, green-500, red-500)
+> 31 | * **Typography**: Use dramatic scale contrast — a massive `text-7xl font-black` headline next to `text-xs tracking-widest uppercase` labels. Mix weights aggressively
+     |                                                                    ^
+  32 | * **Layout**: Make the App wrapper part of the design — full-bleed color, diagonal splits, overlapping elements, edge-to-edge sections. Not everything needs to float in a gray void
+  33 | * **Depth**: Earn depth through contrast and layering, not `shadow-md`. Try `shadow-[8px_8px_0px_#000]` for brutalist, or `backdrop-blur-xl bg-white/10` for glass
+  34 | * **Buttons & inputs**: Style them to match the aesthetic — a brutalist button has a hard black border and no border-radius; a luxury button is wide, spaced-out caps, and subtle gold
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     709ms] [ERROR] ./src/lib/prompts/generation.tsx:31:68
+Parsing ecmascript source code failed
+  29 | **DO pursue originality:**
+  30 | * **Color**: Pick a palette with intention — dark charcoal + warm amber, off-white + forest green, deep navy + coral, stone + rust. Avoid the default Tailwind rainbow (blue-500, green-500, red-500)
+> 31 | * **Typography**: Use dramatic scale contrast — a massive `text-7xl font-black` headline next to `text-xs tracking-widest uppercase` labels. Mix weights aggressively
+     |                                                                    ^
+  32 | * **Layout**: Make the App wrapper part of the design — full-bleed color, diagonal splits, overlapping elements, edge-to-edge sections. Not everything needs to float in a gray void
+  33 | * **Depth**: Earn depth through contrast and layering, not `shadow-md`. Try `shadow-[8px_8px_0px_#000]` for brutalist, or `backdrop-blur-xl bg-white/10` for glass
+  34 | * **Buttons & inputs**: Style them to match the aesthetic — a brutalist button has a hard black border and no border-radius; a luxury button is wide, spaced-out caps, and subtle gold
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     746ms] [ERROR] ./src/lib/prompts/generation.tsx:31:68
+Parsing ecmascript source code failed
+  29 | **DO pursue originality:**
+  30 | * **Color**: Pick a palette with intention — dark charcoal + warm amber, off-white + forest green, deep navy + coral, stone + rust. Avoid the default Tailwind rainbow (blue-500, green-500, red-500)
+> 31 | * **Typography**: Use dramatic scale contrast — a massive `text-7xl font-black` headline next to `text-xs tracking-widest uppercase` labels. Mix weights aggressively
+     |                                                                    ^
+  32 | * **Layout**: Make the App wrapper part of the design — full-bleed color, diagonal splits, overlapping elements, edge-to-edge sections. Not everything needs to float in a gray void
+  33 | * **Depth**: Earn depth through contrast and layering, not `shadow-md`. Try `shadow-[8px_8px_0px_#000]` for brutalist, or `backdrop-blur-xl bg-white/10` for glass
+  34 | * **Buttons & inputs**: Style them to match the aesthetic — a brutalist button has a hard black border and no border-radius; a luxury button is wide, spaced-out caps, and subtle gold
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[   72286ms] [ERROR] ./src/lib/prompts/generation.tsx:31:68
+Parsing ecmascript source code failed
+  29 | **DO pursue originality:**
+  30 | * **Color**: Pick a palette with intention — dark charcoal + warm amber, off-white + forest green, deep navy + coral, stone + rust. Avoid the default Tailwind rainbow (blue-500, green-500, red-500)
+> 31 | * **Typography**: Use dramatic scale contrast — a massive `text-7xl font-black` headline next to `text-xs tracking-widest uppercase` labels. Mix weights aggressively
+     |                                                                    ^
+  32 | * **Layout**: Make the App wrapper part of the design — full-bleed color, diagonal splits, overlapping elements, edge-to-edge sections. Not everything needs to float in a gray void
+  33 | * **Depth**: Earn depth through contrast and layering, not `shadow-md`. Try `shadow-[8px_8px_0px_#000]` for brutalist, or `backdrop-blur-xl bg-white/10` for glass
+  34 | * **Buttons & inputs**: Style them to match the aesthetic — a brutalist button has a hard black border and no border-radius; a luxury button is wide, spaced-out caps, and subtle gold
+
+Identifier cannot follow number
+
+Import trace:
+  App Route:
+    ./src/lib/prompts/generation.tsx
+    ./src/app/api/chat/route.ts @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
