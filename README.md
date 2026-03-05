@@ -47,7 +47,7 @@ Open [http://localhost:3000](http://localhost:3000)
 4. Switch to Code view to see and edit the generated files
 5. Continue iterating with the AI to refine your components
 
-## Features
+## Feature
 
 - AI-powered component generation using Claude
 - Live preview with hot reload
